@@ -32,7 +32,15 @@
 			<Add option="-Wall" />
 			<Add option="-fexceptions" />
 		</Compiler>
+		<Unit filename="Numero.cpp" />
+		<Unit filename="Ramal.cpp" />
+		<Unit filename="Ramal.h" />
+		<Unit filename="Senha.cpp" />
+		<Unit filename="Senha.h" />
+		<Unit filename="Telefone.cpp" />
+		<Unit filename="Telefone.h" />
 		<Unit filename="main.cpp" />
+		<Unit filename="numero.h" />
 		<Extensions>
 			<lib_finder disable_auto="1" />
 		</Extensions>

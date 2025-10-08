@@ -43,7 +43,7 @@ int main() {
     // --- Testando o domínio Telefone ---
     std::cout << "\n--- Testando Dominio Telefone ---" << std::endl;
     try {
-        Telefone t1("+5511987654321");
+        Telefone t1("+5561123456789");
         std::cout << "OK: Telefone '" << t1.getValor() << "' e valido." << std::endl;
         Telefone t4("+551198765a321"); // Erro: contém letra
         std::cout << "Este trecho nao deve ser impresso." << std::endl;
