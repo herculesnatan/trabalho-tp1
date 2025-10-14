@@ -1,55 +1,34 @@
-#include <iostream>
-#include "Numero.h"
-#include "Ramal.h"
-#include "Senha.h"
-#include "Telefone.h"
+#include "dominios.h"
 
 int main() {
-    // --- Testando o dominio Numero ---
-    std::cout << "--- Testando Dominio Numero ---" << std::endl;
-    try {
-        Numero n1(1);
-        std::cout << "OK: Numero " << n1.getValor() << " e valido." << std::endl;
-        Numero n2(999);
-        std::cout << "OK: Numero " << n2.getValor() << " e valido." << std::endl;
-        Numero n3(0); // 
-    } catch (const std::invalid_argument& e) {
-        std::cout << "ERRO: " << e.what() << std::endl;
-    }
+    Capacidade cap;
+    int valor;
+    cout << "Digite a capacidade (1-4): ";
+    cin >> valor;
+    cap.setValor(valor);
+    cout << "Resultado: " << cap.getValor() << endl;
 
-    // --- Testando o dominio Ramal ---
-    std::cout << "\n--- Testando Dominio Ramal ---" << std::endl;
-    try {
-        Ramal r1(0);
-        std::cout << "OK: Ramal " << r1.getValor() << " e valido." << std::endl;
-        Ramal r2(50);
-        std::cout << "OK: Ramal " << r2.getValor() << " e valido." << std::endl;
-        Ramal r3(51); 
-    } catch (const std::invalid_argument& e) {
-        std::cout << "ERRO: " << e.what() << std::endl;
-    }
+    Cartao cart;
+    string numero;
+    cout << "Digite o numero do cartao (16 digitos): ";
+    cin >> numero;
+    cart.setNumero(numero);
+    cout << "Resultado: " << cart.getNumero() << endl;
 
-    // --- Testando o dominio Senha ---
-    std::cout << "\n--- Testando Dominio Senha ---" << std::endl;
-    try {
-        Senha s1("aB1!c");
-        std::cout << "OK: Senha '" << s1.getValor() << "' e valida." << std::endl;
-        Senha s7("aB1c2"); 
-        std::cout << "Este trecho nao deve ser impresso." << std::endl;
-    } catch (const std::invalid_argument& e) {
-        std::cout << "ERRO: " << e.what() << std::endl;
-    }
+    Codigo cod;
+    string codigo;
+    cout << "Digite o codigo (10 caracteres): ";
+    cin >> codigo;
+    cod.setValor(codigo);
+    cout << "Resultado: " << cod.getValor() << endl;
 
-    // --- Testando o dominio Telefone ---
-    std::cout << "\n--- Testando Dominio Telefone ---" << std::endl;
-    try {
-        Telefone t1("+5561123456789");
-        std::cout << "OK: Telefone '" << t1.getValor() << "' e valido." << std::endl;
-        Telefone t4("+551198765a321"); 
-        std::cout << "Este trecho nao deve ser impresso." << std::endl;
-    } catch (const std::invalid_argument& e) {
-        std::cout << "ERRO: " << e.what() << std::endl;
-    }
+    Data data;
+    int dia, ano;
+    string mes;
+    cout << "Digite dia, mes (ex: JAN), e ano: ";
+    cin >> dia >> mes >> ano;
+    data.setData(dia, mes, ano);
+    data.mostrarData();
 
     return 0;
 }
