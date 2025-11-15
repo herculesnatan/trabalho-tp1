@@ -1,0 +1,62 @@
+# depslib dependency file v1.0
+1743445502 source:c:\users\noteb\onedrive\documentos\sistemahotel\gestaohotel\main.cpp
+	<iostream>
+
+1763220929 source:c:\users\noteb\onedrive\documentos\sistemahotel\gestaohotel\dominio\cartao.cpp
+	"Cartao.h"
+	<numeric>
+	<algorithm>
+
+1763220936 c:\users\noteb\onedrive\documentos\sistemahotel\gestaohotel\dominio\cartao.h
+	<string>
+	<stdexcept>
+
+1763218015 source:c:\users\noteb\onedrive\documentos\sistemahotel\gestaohotel\src\capacidade.cpp
+	"Capacidade.h"
+
+1763220913 c:\users\noteb\onedrive\documentos\sistemahotel\gestaohotel\dominio\capacidade.h
+	<stdexcept>
+
+1763218250 source:c:\users\noteb\onedrive\documentos\sistemahotel\gestaohotel\src\codigo.cpp
+	"Codigo.h"
+	<cctype>
+
+1763228049 c:\users\noteb\onedrive\documentos\sistemahotel\gestaohotel\include\codigo.h
+	<string>
+	<stdexcept>
+	<cctype>
+
+1763218322 source:c:\users\noteb\onedrive\documentos\sistemahotel\gestaohotel\src\dinheiro.cpp
+	"Dinheiro.h"
+	<cmath>
+
+1763218274 c:\users\noteb\onedrive\documentos\sistemahotel\gestaohotel\include\dinheiro.h
+	<stdexcept>
+
+1763221575 source:c:\users\noteb\onedrive\documentos\sistemahotel\gestaohotel\src\email.cpp
+	"email.h"
+	<stdexcept>
+	<cctype>
+
+1763220958 c:\users\noteb\onedrive\documentos\sistemahotel\gestaohotel\include\email.h
+	<string>
+	<stdexcept>
+
+1763221633 source:c:\users\noteb\onedrive\documentos\sistemahotel\gestaohotel\src\endereco.cpp
+	"Endereco.h"
+	<cctype>
+	<stdexcept>
+
+1763220969 c:\users\noteb\onedrive\documentos\sistemahotel\gestaohotel\include\endereco.h
+	<string>
+	<stdexcept>
+
+1763221697 source:c:\users\noteb\onedrive\documentos\sistemahotel\gestaohotel\src\nome.cpp
+	"Nome.h"
+	<cctype>
+	<stdexcept>
+
+1763220974 c:\users\noteb\onedrive\documentos\sistemahotel\gestaohotel\include\nome.h
+	<string>
+	<stdexcept>
+
